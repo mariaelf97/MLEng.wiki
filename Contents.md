@@ -8,7 +8,7 @@
   - Correlated features
   - Random Forest variable importance 
   - Predictor-response plots, mean of response plots and values, regression analysis (p-value, t-value), brute force table and plots
-4- Model building
+4. Model building
   - Train-test split
   - RF classifier
   - KNN classifier
