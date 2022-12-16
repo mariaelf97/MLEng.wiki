@@ -34,7 +34,7 @@ game table's local_date column was merged into team_pitching_counts and team_bat
 - Strikeout
 
 
-These features where further used to build features as following:
+The aforementioned features where further used to build features as following:
 (Batting) (all values are rolling sum for the last 100 days)
 - Single 
 - Double  
@@ -56,3 +56,23 @@ These features where further used to build features as following:
 - Single + Double + Triple + Home_Run
 - Home_Run / Single + Double + Triple + Home_Run (** This feature is imaginary and made by me)
 
+(Pitching) (all values are rolling sum for the last 100 days) 
+- Single
+- Double 
+- Triple
+- atBat
+- Home_Run
+- Hit
+- Walk
+- Ground_Out
+- Flyout
+- Strikeout
+- Ground_Out / Flyout
+- Strikeout / Home_Run
+- atBat / Home_Run
+- atBat / Hit
+
+
+When joining these two tables with the boxscore table, features were divided to away and home features based on the column home_away
+Each feature therefore, had 2 values. These values were marked as _home or _away at the end of each variable name.
+In addition to all these variables, differences between _home and _away values were also calculated and marked as _diff at the end of each variable name.
