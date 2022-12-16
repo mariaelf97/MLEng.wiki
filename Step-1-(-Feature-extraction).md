@@ -19,6 +19,40 @@ game table's local_date column was merged into team_pitching_counts and team_bat
 - Ground_Out
 - Flyout
 - Strikeout
+- Hit_by_Pitch
 
-2.
+2. team_pitching_counts 
+- Single
+- Double 
+- Triple
+- atBat
+- Home_Run
+- Hit
+- Walk
+- Ground_Out
+- Flyout
+- Strikeout
+
+
+These features where further used to build features as following:
+(Batting) (all values are rolling sum for the last 100 days)
+- Single 
+- Double  
+- Triple 
+- atBat  
+- Home_Run 
+- Hit 
+- Walk 
+- Ground_Out 
+- Flyout 
+- Strikeout
+- Hit_by_Pitch 
+- atBat / Home_Run 
+- Walk / Strikeout 
+- Ground_Out / Flyout 
+- atBat / Hit 
+- Home_Run / Hit 
+- Hit + Walk + Hit_by_Pitch 
+- Single + Double + Triple + Home_Run
+- Home_Run / Single + Double + Triple + Home_Run (** This feature is imaginary and made by me)
 
