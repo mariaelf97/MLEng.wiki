@@ -10,4 +10,8 @@ Results
 2. batting_go_to_fo 
 These variables were removed from the analysis due to huge number of missing values. The remaining 219 missing values were removed because of the small ratio.
 
- 
+- Changing response variable to numeric
+This was done because machine learning algorithms cannot handle categorical variables (winner is the home team is indicated as 1, else 0)
+- removing unnecessary variables 
+team_id and game_id were further removed from the dataset as they did not provide any additional information to the model.
+[ notes ] I am not entirely sure about this but if we want to include these, they should be categorical and change to numeric using one_hot encoding approach. This may not be a good idea as it introduces thousands of new features to the model.
