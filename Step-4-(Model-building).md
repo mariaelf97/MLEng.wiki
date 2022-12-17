@@ -1,5 +1,8 @@
 I used the RF and KNN models for my analysis.
 including all 23 features found important by RF resulted in : 
+
+
+
 `-----RF Model Prediction------`
 `confustion matrix is :  [[599 592]`
  `[687 689]]`
