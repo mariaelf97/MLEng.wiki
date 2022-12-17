@@ -1,4 +1,5 @@
-## One final dataset called "joined_team_batting_pitching_boxscore_diff" was extracted and passed to the python script.
+## Data 
+One final dataset called "joined_team_batting_pitching_boxscore_diff" was extracted and passed to the python script.
 - Handling missing values :
 
 ## Mistake
