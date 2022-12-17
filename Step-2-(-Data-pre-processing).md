@@ -1,9 +1,9 @@
 ## One final dataset called "joined_team_batting_pitching_boxscore_diff" was extracted and passed to the python script.
 - Handling missing values :
 
-## (Mistake) 
+## Mistake
 At first, when calculating rolling sum for each feature I used IFNULL(var_name,0) function which changed all null values to 0 but I noticed that I am introducing bias to data this way by adding a static value to each missing cell without any solid rationale. 
-## (Correction)
+## Correction
 I decided not to use this function anymore and instead look into how many missing values my data actually had.
 ## Empty fields 
 When checking for missing values, I noticed that some cells were empty and not recognized as NULLs by python. 
