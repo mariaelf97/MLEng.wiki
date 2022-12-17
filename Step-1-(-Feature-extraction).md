@@ -1,4 +1,4 @@
-[Baseball database](teaching.mrsharky.com/data/baseball.sql.tar.gz) , is a db that contains more than 35 tables with information about baseball games, players, team and etc. To explore the data, I have created an entity relationship diagram ([ERD](https://lucid.app/lucidchart/28e0d7b8-c6a5-403f-b53c-821a4b658b76/edit?viewport_loc=-132%2C696%2C2325%2C1097%2C0_0&invitationId=inv_5f10eba2-ed67-47a4-9ce2-abf6a3930630))
+
 For the purpose of this project which is to predict if the home team is winning, I have used tables as following : 
 1. game (to grab date of each game)
 2. team_batting_counts (to grab batting statistics for each team)
