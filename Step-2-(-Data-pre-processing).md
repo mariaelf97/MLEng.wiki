@@ -15,3 +15,5 @@ This was done because machine learning algorithms cannot handle categorical vari
 - removing unnecessary variables 
 team_id and game_id were further removed from the dataset as they did not provide any additional information to the model.
 [ notes ] I am not entirely sure about this but if we want to include these, they should be categorical and change to numeric using one_hot encoding approach. This may not be a good idea as it introduces thousands of new features to the model.
+- Removing highly correlated variables
+As using highly correlated values increases the risk of model over fitting, I used upper triangular part of the correlation matrix to determine which variables were highly correlated. For this purpose, I used 0.7 as my correlation ratio threshold. The remaining variables were further analyzed to find the best features to include in the model.
