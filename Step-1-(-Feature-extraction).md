@@ -7,7 +7,7 @@ For the purpose of this project which is to predict if the home team is winning,
 
 All feature extraction processes were done using mysql. (please refer to batting_average.sql in the HW folder for the code)
 First, game , team_pitching_counts and team_batting_counts were all indexed to make the join query faster.
-game table's local_date column was merged into team_pitching_counts and team_batting_counts using game_id column. The following features were selected for the model:
+Then, game table's local_date column was merged with the tables team_pitching_counts and team_batting_counts using the game_id column. The following features were selected for further feature building process.
 1. team_batting_counts 
 - Single
 - Double 
@@ -73,6 +73,6 @@ The aforementioned features where further used to build features as following:
 - atBat / Hit
 
 
-When joining these two tables with the boxscore table, features were divided to away and home features based on the column home_away
-Each feature therefore, had 2 values. These values were marked as _home or _away at the end of each variable name.
-In addition to all these variables, differences between _home and _away values were also calculated and marked as _diff at the end of each variable name.
+When joining these two tables with the boxscore table, features were divided to away and home features based on the column home_away.
+Each feature therefore, has 2 values. These values are marked as _home or _away at the end of each variable name.
+In addition to all these variables, differences between _home and _away values are also calculated and marked as _diff at the end of each variable name.
