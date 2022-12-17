@@ -20,4 +20,8 @@ As using highly correlated values increases the risk of model over fitting, I us
 - Train test split for RF feature importance analysis
 My dataset contained 1944 days, therefore, I decided to split it to train test using 0.2 as test ratio and 0.8 (1555 days) as train ratio.
 The cutting threshold would be 2011-06-02.
+- RF variable importance analysis listed the following 21 features as the most significant features:
+
+- The aforementioned features were further investigated using mean of response plots, regression analysis, brute force tables.
+Average batting for away team was found as one of the most predictive variables using the weighted mean of response value, its predictor response plot also showed lower mean value for the winner team. mean of response plot also showed a pattern in mean value of response in the fifth bin of the predictor.
 
