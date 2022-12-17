@@ -17,3 +17,7 @@ team_id and game_id were further removed from the dataset as they did not provid
 [ notes ] I am not entirely sure about this but if we want to include these, they should be categorical and change to numeric using one_hot encoding approach. This may not be a good idea as it introduces thousands of new features to the model.
 - Removing highly correlated variables
 As using highly correlated values increases the risk of model over fitting, I used upper triangular part of the correlation matrix to determine which variables were highly correlated. For this purpose, I used 0.7 as my correlation ratio threshold. The remaining variables were further analyzed to find the best features to include in the model.
+- Train test split for RF feature importance analysis
+My dataset contained 1944 days, therefore, I decided to split it to train test using 0.2 as test ratio and 0.8 (1555 days) as train ratio.
+The cutting threshold would be 2011-06-02.
+
