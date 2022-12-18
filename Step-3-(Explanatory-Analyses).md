@@ -30,3 +30,4 @@ Average batting for away team was found as one of the most predictive variables 
 
 - Looking at the pair-wise relationship plots (brute force values), pitching_homerun_diff and pitching_flyout_or_airout_diff outcome seem to be fairly correlated (core = 0.63). When looking at their brute-force plot, I noticed that when these two variables are zero, there is a greater chance for the home team to win.
 (All plots can be found in the output folder)
+- I repeated the same analysis for all combinations of features.
