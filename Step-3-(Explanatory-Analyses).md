@@ -26,6 +26,6 @@ pitching_baseonball_or_walk_home_diff',
 'batting_triple_diff'
 ## Explanatory analysis
 - The aforementioned features were further investigated using mean of response plots, regression analysis, brute force tables.
-Average batting for away team was found as one of the most predictive variables using the weighted mean of response value, its predictor response plot also showed lower mean value for the winner team. The mean of response plot also showed a pattern in mean value of response in the fifth bin of the predictor. 
+Average batting for away team was found as one of the most predictive variables using the weighted mean of response value, its predictor response plot also showed lower mean value for the winner team. The mean of response plot also showed a pattern in mean value of response in the fifth bin of the predictor. pitching_so_to_hr_home variable had a wighted mean of response value of 0.006. I made sure to include all variables with mean of response value greater than 0.001.
 
 - Looking at the pair-wise relationship plots (brute force values), pitching_homerun_diff and pitching_flyout_or_airout_diff outcome seem to be fairly correlated ( core = 0.63) and ..
